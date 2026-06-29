@@ -4,6 +4,7 @@ import WeatherResult from './components/WeatherResult';
 import HourlyForecast from './components/HourlyForecast';
 import DailyForecast from './components/DailyForecast';
 import Footer from './components/Footer';
+import WeatherBackground3D from './WeatherBackground3D';
 
 const API_KEY = import.meta.env.VITE_OPENWEATHER_API_KEY;
 
@@ -145,7 +146,15 @@ function App() {
   const backgroundGradient = getWeatherBackground(weather);
 
   return (
-    <div className={`min-h-screen bg-gradient-to-br ${backgroundGradient} transition-all duration-1000 flex flex-col`}>
+    <div className="min-h-screen flex flex-col relative">
+      <div 
+        className={`fixed inset-0 bg-gradient-to-br ${backgroundGradient} transition-all duration-1000`} 
+        style={{ zIndex: -2 }} 
+      />
+      <WeatherBackground3D 
+        weatherCode={weather?.weather?.[0]?.id} 
+        isNight={weather?.weather?.[0]?.icon?.endsWith('n')} 
+      />
       <div className="flex-grow flex items-center justify-center p-4">
         <div className="bg-white/10 backdrop-blur-lg p-4 sm:p-8 rounded-2xl shadow-2xl w-full max-w-4xl mx-4 sm:mx-0 space-y-6 sm:space-y-8 border border-white/20">
           <div className="w-full">
