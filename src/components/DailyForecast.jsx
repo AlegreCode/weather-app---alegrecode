@@ -31,13 +31,13 @@ const DailyForecast = ({ forecastList }) => {
   if (!forecastList || processedForecast.length === 0) return null;
 
   return (
-    <div className="text-white p-6 sm:p-8 rounded-2xl bg-white/10 backdrop-blur-md shadow-xl border border-white/10">
+    <div className="text-white p-6 sm:p-8 rounded-2xl bg-black/20 backdrop-blur-md shadow-xl border border-white/10">
       <h2 className="text-2xl sm:text-3xl font-bold mb-6 text-center text-white drop-shadow">5-Day Forecast</h2>
       <div className="space-y-4">
         {processedForecast.map((item, index) => (
           <div 
             key={index} 
-            className="bg-white/5 p-4 sm:p-5 rounded-xl border border-white/5 hover:border-white/20 backdrop-blur-md shadow-md hover:shadow-lg transition-all duration-300 hover:bg-white/10"
+            className="bg-black/15 p-4 sm:p-5 rounded-xl border border-white/5 hover:border-white/20 backdrop-blur-md shadow-md hover:shadow-lg transition-all duration-300 hover:bg-black/25"
           >
             <div className="flex items-center justify-between">
               <div className="flex items-center space-x-4">

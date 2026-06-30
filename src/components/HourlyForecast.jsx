@@ -12,7 +12,7 @@ const HourlyForecast = ({ forecastList }) => {
         {hourlyData.map((item, index) => (
           <div 
             key={index} 
-            className="flex flex-col items-center bg-white/10 p-4 sm:p-5 rounded-2xl backdrop-blur-md shadow-md border border-white/10 hover:border-white/25 hover:bg-white/15 transition-all duration-300 hover:scale-105 min-w-[110px] sm:min-w-[130px] snap-center"
+            className="flex flex-col items-center bg-black/20 p-4 sm:p-5 rounded-2xl backdrop-blur-md shadow-md border border-white/10 hover:border-white/25 hover:bg-black/25 transition-all duration-300 hover:scale-105 min-w-[110px] sm:min-w-[130px] snap-center"
           >
             <p className="font-semibold text-white/90 text-sm sm:text-base mb-2">
               {new Date(item.dt * 1000).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}

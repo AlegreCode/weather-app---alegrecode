@@ -13,9 +13,9 @@ const WeatherResult = ({ weather, error, loading }) => {
       {weather && (
         <div className="space-y-6">
           {/* Main Weather Card */}
-          <div className="flex flex-col items-center space-y-4 bg-white/10 backdrop-blur-md p-6 sm:p-8 rounded-3xl shadow-xl border border-white/10 relative overflow-hidden">
+          <div className="flex flex-col items-center space-y-4 bg-black/20 backdrop-blur-md p-6 sm:p-8 rounded-3xl shadow-xl border border-white/10 relative overflow-hidden">
             {/* Soft background light glow */}
-            <div className="absolute -top-24 -left-24 w-48 h-48 bg-white/10 rounded-full blur-3xl pointer-events-none"></div>
+            <div className="absolute -top-24 -left-24 w-48 h-48 bg-white/8 rounded-full blur-3xl pointer-events-none"></div>
             
             <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-wide drop-shadow-sm">
               {weather.name}, {weather.sys.country}
@@ -38,36 +38,36 @@ const WeatherResult = ({ weather, error, loading }) => {
           {/* Details Grid */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
             {/* Feels Like */}
-            <div className="bg-white/10 border border-white/10 backdrop-blur-md rounded-2xl p-4 sm:p-5 flex flex-col items-center justify-center shadow-md hover:shadow-xl transition-all duration-300 hover:scale-105">
+            <div className="bg-black/20 border border-white/10 backdrop-blur-md rounded-2xl p-4 sm:p-5 flex flex-col items-center justify-center shadow-md hover:shadow-xl transition-all duration-300 hover:scale-105">
               <WiThermometer size={32} color="#ffffff" className="text-white/80 mb-2" />
-              <span className="text-xs text-white/60 font-medium">Feels Like</span>
+              <span className="text-xs text-white/70 font-medium">Feels Like</span>
               <span className="text-lg sm:text-xl font-bold text-white mt-1">
                 {Math.round(weather.main.feels_like)}°C
               </span>
             </div>
 
             {/* Humidity */}
-            <div className="bg-white/10 border border-white/10 backdrop-blur-md rounded-2xl p-4 sm:p-5 flex flex-col items-center justify-center shadow-md hover:shadow-xl transition-all duration-300 hover:scale-105">
+            <div className="bg-black/20 border border-white/10 backdrop-blur-md rounded-2xl p-4 sm:p-5 flex flex-col items-center justify-center shadow-md hover:shadow-xl transition-all duration-300 hover:scale-105">
               <WiHumidity size={32} color="#ffffff" className="text-white/80 mb-2" />
-              <span className="text-xs text-white/60 font-medium">Humidity</span>
+              <span className="text-xs text-white/70 font-medium">Humidity</span>
               <span className="text-lg sm:text-xl font-bold text-white mt-1">
                 {weather.main.humidity}%
               </span>
             </div>
 
             {/* Wind Speed */}
-            <div className="bg-white/10 border border-white/10 backdrop-blur-md rounded-2xl p-4 sm:p-5 flex flex-col items-center justify-center shadow-md hover:shadow-xl transition-all duration-300 hover:scale-105">
+            <div className="bg-black/20 border border-white/10 backdrop-blur-md rounded-2xl p-4 sm:p-5 flex flex-col items-center justify-center shadow-md hover:shadow-xl transition-all duration-300 hover:scale-105">
               <WiStrongWind size={32} color="#ffffff" className="text-white/80 mb-2" />
-              <span className="text-xs text-white/60 font-medium">Wind</span>
+              <span className="text-xs text-white/70 font-medium">Wind</span>
               <span className="text-lg sm:text-xl font-bold text-white mt-1">
                 {Math.round(weather.wind.speed * 3.6)} km/h
               </span>
             </div>
 
             {/* Pressure */}
-            <div className="bg-white/10 border border-white/10 backdrop-blur-md rounded-2xl p-4 sm:p-5 flex flex-col items-center justify-center shadow-md hover:shadow-xl transition-all duration-300 hover:scale-105">
+            <div className="bg-black/20 border border-white/10 backdrop-blur-md rounded-2xl p-4 sm:p-5 flex flex-col items-center justify-center shadow-md hover:shadow-xl transition-all duration-300 hover:scale-105">
               <WiBarometer size={32} color="#ffffff" className="text-white/80 mb-2" />
-              <span className="text-xs text-white/60 font-medium">Pressure</span>
+              <span className="text-xs text-white/70 font-medium">Pressure</span>
               <span className="text-lg sm:text-xl font-bold text-white mt-1">
                 {weather.main.pressure} hPa
               </span>

@@ -9,13 +9,13 @@ function getWeatherConfig(id, isNight) {
   // Defaults (Clear Day)
   let config = {
     type: 'clear',
-    ambientColor: '#fffdeb',
-    ambientIntensity: 0.85,
-    dirColor: '#fff5db',
-    dirIntensity: 1.3,
+    ambientColor: '#c8daf0',
+    ambientIntensity: 0.7,
+    dirColor: '#e8d8b0',
+    dirIntensity: 1.1,
     dirPosition: [5, 15, 5],
-    fogColor: '#93c5fd',
-    fogDensity: 0.005,
+    fogColor: '#3b6fa0',
+    fogDensity: 0.006,
     skyTurbidity: 8,
     skyRayleigh: 3,
     skySunPosition: [100, 20, 100],
@@ -135,19 +135,19 @@ function getWeatherConfig(id, isNight) {
       config.cloudOpacity = isOvercast ? 0.8 : 0.5;
     } else {
       config.type = 'clouds';
-      config.ambientColor = isOvercast ? '#bdc3c7' : '#fffdf0';
-      config.ambientIntensity = isOvercast ? 0.65 : 0.9;
-      config.dirColor = isOvercast ? '#95a5a6' : '#fff9e6';
-      config.dirIntensity = isOvercast ? 0.85 : 1.4;
-      config.fogColor = isOvercast ? '#cbd5e1' : '#93c5fd';
-      config.fogDensity = isOvercast ? 0.012 : 0.006;
+      config.ambientColor = isOvercast ? '#6b7d8d' : '#8fa8c8';
+      config.ambientIntensity = isOvercast ? 0.5 : 0.65;
+      config.dirColor = isOvercast ? '#6b7b8a' : '#c8d0e0';
+      config.dirIntensity = isOvercast ? 0.6 : 0.9;
+      config.fogColor = isOvercast ? '#4a5568' : '#2d5a88';
+      config.fogDensity = isOvercast ? 0.015 : 0.008;
       config.skyTurbidity = isOvercast ? 14 : 9;
       config.skyRayleigh = isOvercast ? 1.5 : 3.5;
       config.skySunPosition = isOvercast ? [100, 5, 100] : [100, 25, 100];
       config.showSun = !isOvercast;
       config.cloudsCount = isOvercast ? 4 : 2;
-      config.cloudColor = isOvercast ? '#cbd5e1' : '#ffffff';
-      config.cloudOpacity = isOvercast ? 0.85 : 0.65;
+      config.cloudColor = isOvercast ? '#6b7d8d' : '#a0b8d0';
+      config.cloudOpacity = isOvercast ? 0.85 : 0.7;
     }
   }
 

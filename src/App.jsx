@@ -25,10 +25,10 @@ const getWeatherBackground = (weather) => {
     return 'from-slate-700 via-zinc-800 to-gray-900';
   }
   if (weatherId === 800) {
-    return 'from-amber-500 via-sky-600 to-indigo-900';
+    return 'from-amber-600 via-sky-700 to-indigo-900';
   }
   if (weatherId > 800) {
-    return 'from-slate-600 via-slate-800 to-indigo-950';
+    return 'from-slate-700 via-slate-800 to-indigo-950';
   }
   return 'from-blue-900 to-indigo-900';
 };
@@ -156,7 +156,7 @@ function App() {
         isNight={weather?.weather?.[0]?.icon?.endsWith('n')} 
       />
       <div className="flex-grow flex items-center justify-center p-4">
-        <div className="bg-white/10 backdrop-blur-lg p-4 sm:p-8 rounded-2xl shadow-2xl w-full max-w-4xl mx-4 sm:mx-0 space-y-6 sm:space-y-8 border border-white/20">
+        <div className="bg-black/30 backdrop-blur-xl p-4 sm:p-8 rounded-2xl shadow-2xl w-full max-w-4xl mx-4 sm:mx-0 space-y-6 sm:space-y-8 border border-white/15">
           <div className="w-full">
             <h1 className="text-3xl sm:text-4xl font-extrabold mb-6 text-white text-center tracking-wide drop-shadow-md">Weather App</h1>
             <WeatherForm city={city} setCity={setCity} getWeather={getWeather} loading={loading} />

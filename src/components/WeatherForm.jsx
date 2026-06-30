@@ -10,12 +10,12 @@ const WeatherForm = ({ city, setCity, getWeather, loading }) => {
         onChange={(e) => setCity(e.target.value)}
         placeholder="Search for a city..."
         disabled={loading}
-        className="flex-grow p-4 pl-6 border border-transparent focus:outline-none bg-white/10 text-white placeholder-white/70 backdrop-blur-md transition-all duration-300 focus:bg-white/20 text-base sm:text-lg disabled:opacity-75 disabled:cursor-not-allowed"
+        className="flex-grow p-4 pl-6 border border-transparent focus:outline-none bg-black/20 text-white placeholder-white/70 backdrop-blur-md transition-all duration-300 focus:bg-black/30 text-base sm:text-lg disabled:opacity-75 disabled:cursor-not-allowed"
       />
       <button
         type="submit"
         disabled={loading}
-        className="bg-white/20 hover:bg-white/35 text-white font-semibold py-4 px-6 sm:px-8 transition-all duration-300 flex items-center justify-center space-x-2 active:scale-95 disabled:opacity-75 disabled:cursor-not-allowed"
+        className="bg-black/25 hover:bg-black/40 text-white font-semibold py-4 px-6 sm:px-8 transition-all duration-300 flex items-center justify-center space-x-2 active:scale-95 disabled:opacity-75 disabled:cursor-not-allowed"
       >
         {loading ? (
           <svg className="animate-spin h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
