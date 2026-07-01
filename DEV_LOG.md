@@ -34,3 +34,23 @@ Soluciones Implementadas:
 
 Decisiones TÃ©cnicas (Trade-offs):
 - En lugar de cambiar el color del texto dinÃ¡micamente segÃºn el clima, se optÃ³ por oscurecer los fondos y los paneles de la interfaz para mantener una estÃ©tica unificada (texto blanco en todas partes) y evitar cÃ¡lculos complejos o destellos no deseados durante las transiciones.
+
+---
+
+Fecha: 2026-06-30
+
+Hito: Rediseño de la Tarjeta Principal de Clima a Estilo Widget.
+
+Contexto y Problema: La tarjeta principal de clima usaba un estilo glassmorphism translúcido que presentaba problemas de contraste dependiendo del fondo 3D activo. Además, se buscaba modernizar el diseño siguiendo referencias visuales de widgets limpios con fondos gradientes sólidos y pronóstico integrado.
+
+Soluciones Implementadas:
+- **Gradientes Dinámicos**: Creación de la utilidad weatherGradients.js para asignar un fondo de gradiente lineal sólido a la tarjeta principal dependiendo del estado del clima (soleado, lluvioso, nieve, etc.) y si es de día o de noche.
+- **Partículas CSS**: Implementación del componente WeatherCardParticles.jsx que añade animaciones CSS sutiles de lluvia, nieve o neblina dentro de los límites de la tarjeta principal (overlay sin interferir en clics).
+- **Reloj Local**: Nueva utilidad getLocalTime.js que usa el timezone devuelto por la API de OpenWeather para mostrar la hora y fecha local de la ciudad buscada.
+- **Mini Tira de Pronóstico**: Creación del componente MiniDailyStrip.jsx que muestra un resumen muy limpio de 5 días directamente dentro de la tarjeta principal usando íconos reducidos.
+- **Rediseño del Layout (WeatherResult)**: La temperatura principal ahora destaca a la izquierda en tamaño extra-grande. Se muestra la mínima y máxima del día de manera prominente, y los detalles adicionales (Feels Like, etc.) han sido estilizados con bordes redondeados y fondos integrados (white/10).
+- **Tipografía**: Importación de la fuente "Outfit" desde Google Fonts para darle un toque más limpio y curvo al texto de la aplicación.
+
+Decisiones Técnicas (Trade-offs):
+- Se mantuvo el fondo 3D global detrás de las tarjetas, logrando una combinación interesante entre un fondo inmersivo y una tarjeta principal sólida que garantiza el 100% de legibilidad en cualquier situación climática.
+- Se ha optado por implementar las partículas (lluvia, nieve) de la tarjeta mediante CSS puro (::before y ox-shadow) en lugar de añadir más WebGL al DOM, asegurando 0 impacto en el rendimiento.

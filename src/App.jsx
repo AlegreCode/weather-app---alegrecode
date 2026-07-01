@@ -160,7 +160,7 @@ function App() {
           <div className="w-full">
             <h1 className="text-3xl sm:text-4xl font-extrabold mb-6 text-white text-center tracking-wide drop-shadow-md">Weather App</h1>
             <WeatherForm city={city} setCity={setCity} getWeather={getWeather} loading={loading} />
-            <WeatherResult weather={weather} error={error} loading={loading} />
+            <WeatherResult weather={weather} forecast={forecast} error={error} loading={loading} timezone={weather?.timezone} />
           </div>
           
           {loading && !weather ? (
